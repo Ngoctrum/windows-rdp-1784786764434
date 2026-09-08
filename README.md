@@ -1,2 +1,5 @@
-# windows-rdp-1784786764434
-Windows RDP Server via GitHub Actions &amp; Tailscale
+```bash
+docker build -t xrdp .
+
+
+docker run -d -p 3389:3389 -v xrdp-root-home:/root --name xrdp-root-wine-audio xrdp
